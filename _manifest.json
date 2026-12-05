@@ -1,0 +1,28 @@
+{
+  "manifest_version": 1,
+  "name": "闭嘴插件 (ShutUpPlugin)",
+  "version": "1.0.0",
+  "description": "让麦麦在指定群聊中暂时停止回复消息，支持自定义时长，可打断",
+  "author": {
+    "name": "Assistant"
+  },
+  "license": "MIT",
+  "host_application": {
+    "min_version": "0.10.2",
+    "max_version": "0.12.2"
+  },
+  "keywords": [
+    "shut up",
+    "闭嘴",
+    "禁言",
+    "消息拦截"
+  ],
+  "categories": [
+    "Utility Tools"
+  ],
+  "default_locale": "zh-CN",
+  "plugin_info": {
+    "is_built_in": false
+  },
+  "id": "shut_up_plugin"
+}
